@@ -1,0 +1,10 @@
+# Freebuff / chat files
+.cloud-attachments/
+.freebuff/
+
+# Local tooling
+node_modules/
+.DS_Store
+*.log
+
+# Build outputs stay in build/ on purpose so the place file is easy to download.
